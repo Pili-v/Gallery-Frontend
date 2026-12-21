@@ -9,7 +9,7 @@ TPO de Aplicaciones Interactivas (UADE), grupo 11. El backend está en
 
 ## Cómo correrlo
 
-Necesita Node 20.19 o superior (o 22.12+) y el backend corriendo en `http://localhost:8080` (la dirección está en `src/redux/http.js`).
+Necesita Node 20.19 o superior (o 22.12+) y el backend corriendo en `http://localhost:8080`. Para usar otro, definí `VITE_API_URL` con su dirección, sin barra final.
 
 ```bash
 npm install

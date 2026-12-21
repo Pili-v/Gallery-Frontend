@@ -12,7 +12,8 @@ import { getToken } from "../api/sesion"
 // Lo escucha el componente SesionVencida, que muestra el cartel.
 export const SESION_VENCIDA = "sesion-vencida"
 
-export const http = axios.create({ baseURL: "http://localhost:8080" })
+// La dirección sale de VITE_API_URL (se define al compilar, por ejemplo en Vercel). Sin la variable, el back local.
+export const http = axios.create({ baseURL: import.meta.env.VITE_API_URL || "http://localhost:8080" })
 
 // Una lista puede llegar como [ {...} ] o, paginada, como { content: [ {...} ] }. Un 204 llega como null.
 // Esta función deja siempre un array.
